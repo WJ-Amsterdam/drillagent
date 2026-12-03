@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aanbestedingsrecht Drill — VU Leergang</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>⚖️ Aanbestedingsrecht Drill</h1>
+  <p class="ondertitel">VU Law Academy — leergang Aanbestedingsrecht voor juristen · examen 11 januari 2027</p>
+</header>
+<main id="app">
+  <section id="scherm-start" class="scherm">
+    <h2>Kies een drill</h2>
+    <div class="modussen">
+      <button class="modus" data-modus="alles">🌐 Alle colleges door elkaar</button>
+      <button class="modus" data-modus="fout">❌ Alleen foute/onbeantwoorde vragen</button>
+      <button class="modus" data-modus="examen">📝 Examen-simulatie (30 vragen)</button>
+    </div>
+    <h2>Per college</h2>
+    <div id="college-lijst" class="college-lijst"></div>
+    <div class="statistieken" id="totaal-statistieken"></div>
+    <button id="wis-voortgang" class="gevaarlijk">Voortgang wissen</button>
+  </section>
+
+  <section id="scherm-vraag" class="scherm verborgen">
+    <div class="vraag-balk">
+      <span id="vraag-teller"></span>
+      <span id="vraag-college"></span>
+    </div>
+    <div class="voortgang-lijn"><div id="voortgang-vulling"></div></div>
+    <h2 id="vraag-tekst"></h2>
+    <div id="opties" class="opties"></div>
+    <div id="toelichting" class="toelichting verborgen"></div>
+    <button id="volgende" class="primair verborgen">Volgende vraag →</button>
+  </section>
+
+  <section id="scherm-resultaat" class="scherm verborgen">
+    <h2>Resultaat</h2>
+    <div id="resultaat-inhoud"></div>
+    <button id="terug-naar-start" class="primair">Terug naar overzicht</button>
+  </section>
+</main>
+<footer>
+  <p>Bron: cursusmateriaal leergang Aanbestedingsrecht (VU), kennisbank <em>aanbestedingsrecht-vu-leergang</em>. Nieuwe stof wordt automatisch aangevuld.</p>
+</footer>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

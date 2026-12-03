@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: #f4f6fa;
+  color: #1c2733;
+}
+header {
+  background: #0b3d91;
+  color: #fff;
+  padding: 1.2rem 1.5rem;
+}
+header h1 { margin: 0; font-size: 1.5rem; }
+.ondertitel { margin: .25rem 0 0; opacity: .85; font-size: .9rem; }
+main { max-width: 860px; margin: 1.5rem auto; padding: 0 1rem; }
+.scherm { background: #fff; border-radius: 12px; padding: 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.verborgen { display: none; }
+h2 { margin-top: 0; }
+.modussen { display: grid; gap: .6rem; margin-bottom: 1.5rem; }
+button {
+  font: inherit; cursor: pointer; border: 1px solid #c9d4e4; background: #eef2f8;
+  border-radius: 8px; padding: .7rem 1rem; text-align: left;
+}
+button:hover { background: #dde6f3; }
+.modus { font-weight: 600; }
+.college-lijst { display: grid; gap: .5rem; }
+.college-kaart { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.college-kaart .info { flex: 1; }
+.college-kaart .titel { font-weight: 600; }
+.college-kaart .meta { font-size: .8rem; color: #5a6a7d; }
+.college-kaart .score { font-size: .85rem; white-space: nowrap; color: #0b3d91; font-weight: 600; }
+.statistieken { margin-top: 1.2rem; font-size: .9rem; color: #444; }
+.gevaarlijk { margin-top: 1rem; color: #b00020; border-color: #e0b4bc; background: #fdeef0; font-size: .85rem; }
+.vraag-balk { display: flex; justify-content: space-between; font-size: .85rem; color: #5a6a7d; margin-bottom: .4rem; }
+.voortgang-lijn { height: 6px; background: #e3e9f2; border-radius: 3px; overflow: hidden; margin-bottom: 1.2rem; }
+#voortgang-vulling { height: 100%; width: 0; background: #0b3d91; transition: width .2s; }
+.opties { display: grid; gap: .6rem; margin: 1rem 0; }
+.optie { display: block; width: 100%; text-align: left; }
+.optie:disabled { cursor: default; }
+.optie.goed { background: #d9f2e3; border-color: #2e9e5b; }
+.optie.fout { background: #fbdde0; border-color: #c0392b; }
+.optie .letter { font-weight: 700; margin-right: .5rem; }
+.toelichting {
+  background: #eef4ff; border-left: 4px solid #0b3d91; padding: .8rem 1rem;
+  border-radius: 6px; margin: 1rem 0; font-size: .95rem;
+}
+.primair { background: #0b3d91; color: #fff; border: none; font-weight: 600; display: block; margin-top: .5rem; }
+.primair:hover { background: #0a347c; }
+#resultaat-inhoud { font-size: 1.05rem; line-height: 1.6; }
+footer { text-align: center; font-size: .8rem; color: #7a8798; padding: 1rem; }
