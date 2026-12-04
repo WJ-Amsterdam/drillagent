@@ -101,7 +101,11 @@ def drill(vragen, rng):
 
 
 def main():
-    pad = kies_bestand(sys.argv[1] if len(sys.argv) > 1 else None)
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if "--sync" in sys.argv:
+        import subprocess
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "drive_sync.py")], check=False)
+    pad = kies_bestand(args[0] if args else None)
     vragen = laad_vragen(pad)
     rng = random.Random()
     print(f"\nBestand: {os.path.basename(pad)} — {len(vragen)} vragen geladen.")

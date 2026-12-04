@@ -29,9 +29,16 @@ Open `app/index.html` in een browser (een statische app; geen server nodig).
 meerkeuzevragen in `mc/` (JSON: `vraag`, `opties`, `correct`, `feedback`):
 
 ```bash
+python3 tools/mc_drill.py --sync                   # sync eerst Drive-map MC, dan drill
 python3 tools/mc_drill.py                          # kies een bestand uit mc/
 python3 tools/mc_drill.py mc/college3_objectief_recht-MC.json
 ```
+
+`--sync` roept `tools/drive_sync.py` aan: die leest via de Google Drive API de map
+`Cursus_aanbestedingsrecht/MC` uit en kopieert alle `.json` naar `mc/`.
+Authenticatie via environment variable `GOOGLE_DRIVE_TOKEN` (OAuth2 access token met
+`drive.readonly` scope) of `GOOGLE_DRIVE_API_KEY`. Zonder credentials gebruikt het
+script de lokale cache in `mc/`.
 
 - Willekeurige volgorde; foute antwoorden worden opnieuw aangeboden tot ze goed zijn
 - Antwoorden met A–D (of 1–4); `q` = stoppen
