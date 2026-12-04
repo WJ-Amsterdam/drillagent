@@ -23,6 +23,20 @@ Open `app/index.html` in een browser (een statische app; geen server nodig).
 - `data/college_*.py` — feitelijke basis per college (term, definitie, bron, bewering)
 - `tools/gen.py` — genereert `app/questions.js` uit `data/`
 
+## MC-drill via script (skill: mc-question-driller)
+
+`tools/mc_drill.py` automatiseert het drill-protocol op de voorgedefinieerde
+meerkeuzevragen in `mc/` (JSON: `vraag`, `opties`, `correct`, `feedback`):
+
+```bash
+python3 tools/mc_drill.py                          # kies een bestand uit mc/
+python3 tools/mc_drill.py mc/college3_objectief_recht-MC.json
+```
+
+- Willekeurige volgorde; foute antwoorden worden opnieuw aangeboden tot ze goed zijn
+- Antwoorden met A–D (of 1–4); `q` = stoppen
+- Eindresultaat: % vragen bij de eerste keer goed; daarna kun je opnieuw beginnen
+
 ## Nieuwe stof toevoegen
 
 Voeg feiten toe aan `data/college_N.py` (of een nieuw college) en draai:
